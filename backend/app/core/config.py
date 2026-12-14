@@ -22,6 +22,8 @@ class Settings(BaseSettings):
 
     LOG_LEVEL: str = "INFO"
 
+    CORS_ORIGINS: list[str] = ["http://localhost:5173"]
+
 
 @lru_cache
 def get_settings() -> Settings:
