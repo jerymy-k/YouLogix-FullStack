@@ -1,0 +1,21 @@
+[project]
+name = "youlogix"
+version = "0.1.0"
+description = "YouExpress - API REST de gestion de livraison de colis (FastAPI)"
+readme = "README.md"
+authors = [
+    { name = "jerymy-k", email = "karimimoha0@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "alembic>=1.20.1",
+    "email-validator>=2.4.0",
+    "fastapi>=0.168.0",
+    "httpx>=0.29.0",
+    "psycopg[binary]>=3.3.10",
+    "pydantic-settings>=2.16.4",
+    "sqlalchemy>=2.1.10",
+    "uvicorn[standard]>=0.56.0",
+]
+[tool.ruff]
+line-length = 100
